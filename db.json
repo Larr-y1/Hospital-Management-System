@@ -1,0 +1,213 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "role": "admin",
+      "full_name": "Brad Pitterson",
+      "email": "pitbrad43@gmail.com",
+      "phone": "+254700000000",
+      "password": "admin123",
+      "user_type": "admin"
+    },
+    {
+      "id": "2",
+      "role": "admin",
+      "full_name": "Elma Baker",
+      "email": "elma543@gmail.com",
+      "phone": "+254701123456",
+      "password": "admin123",
+      "user_type": "admin"
+    },
+    {
+      "id": "3",
+      "role": "staff",
+      "staff_id": "STF001",
+      "full_name": "Dr. Sarah Johnson",
+      "department": "Radiology",
+      "building": "TRI Building",
+      "floor": "2nd Floor",
+      "office": "Room 201",
+      "phone": "+254712345678",
+      "email": "sarah.johnson@hospital.com",
+      "qr_code_data": {
+        "staff_id": "STF001",
+        "name": "Dr. Sarah Johnson",
+        "department": "Radiology"
+      },
+      "assigned_slot_id": null,
+      "parking_status": "not_parked",
+      "password": "staff123",
+      "user_type": "staff"
+    },
+    {
+      "id": "4",
+      "role": "staff",
+      "staff_id": "STF002",
+      "full_name": "Dr. Michael Chen",
+      "department": "Cardiology",
+      "building": "TRI Building",
+      "floor": "3rd Floor",
+      "office": "Room 305",
+      "phone": "+254723456789",
+      "email": "michael.chen@hospital.com",
+      "qr_code_data": {
+        "staff_id": "STF002",
+        "name": "Dr. Michael Chen",
+        "department": "Cardiology"
+      },
+      "assigned_slot_id": "68e94b98e8a581e0728f9380",
+      "parking_status": "not_parked",
+      "password": "staff123",
+      "user_type": "staff"
+    },
+    {
+      "id": "5",
+      "role": "staff",
+      "staff_id": "STF003",
+      "full_name": "Nurse Emma Wilson",
+      "department": "Emergency",
+      "building": "TRI Building",
+      "floor": "Ground Floor",
+      "office": "ER Station 1",
+      "phone": "+254734567890",
+      "email": "emma.wilson@hospital.com",
+      "qr_code_data": {
+        "staff_id": "STF003",
+        "name": "Nurse Emma Wilson",
+        "department": "Emergency"
+      },
+      "assigned_slot_id": null,
+      "parking_status": "not_parked",
+      "password": "staff123",
+      "user_type": "staff"
+    },
+    {
+      "id": "6",
+      "role": "staff",
+      "staff_id": "STF004",
+      "full_name": "Dr. John Mwangi",
+      "department": "Neurology",
+      "building": "IMIC Building",
+      "floor": "1st Floor",
+      "office": "Room 105",
+      "phone": "+254745123789",
+      "email": "john.mwangi@hospital.com",
+      "qr_code_data": {
+        "staff_id": "STF004",
+        "name": "Dr. John Mwangi",
+        "department": "Neurology"
+      },
+      "assigned_slot_id": "SLOT-001",
+      "parking_status": "parked",
+      "password": "staff123",
+      "user_type": "staff"
+    },
+    {
+      "id": "7",
+      "role": "staff",
+      "staff_id": "STF005",
+      "full_name": "Pharmacist Lucy Njeri",
+      "department": "Pharmacy",
+      "building": "General Stores",
+      "floor": "Ground Floor",
+      "office": "Room 12",
+      "phone": "+254756234567",
+      "email": "lucy.njeri@hospital.com",
+      "qr_code_data": {
+        "staff_id": "STF005",
+        "name": "Pharmacist Lucy Njeri",
+        "department": "Pharmacy"
+      },
+      "assigned_slot_id": null,
+      "parking_status": "not_parked",
+      "password": "staff123",
+      "user_type": "staff"
+    },
+    {
+      "id": "8",
+      "role": "staff",
+      "staff_id": "STF006",
+      "full_name": "Technician Brian Ochieng",
+      "department": "IT Support",
+      "building": "Administration Block",
+      "floor": "1st Floor",
+      "office": "Room 103",
+      "phone": "+254767345678",
+      "email": "brian.ochieng@hospital.com",
+      "qr_code_data": {
+        "staff_id": "STF006",
+        "name": "Technician Brian Ochieng",
+        "department": "IT Support"
+      },
+      "assigned_slot_id": null,
+      "parking_status": "not_parked",
+      "password": "staff123",
+      "user_type": "staff"
+    },
+    {
+      "id": "9",
+      "role": "security",
+      "badge_id": "SEC101",
+      "full_name": "Peter Otieno",
+      "station": "Main Gate A",
+      "shift": "Morning",
+      "phone": "+254745678901",
+      "email": "peter.otieno@hospital.com",
+      "password": "security123",
+      "user_type": "security"
+    },
+    {
+      "id": "10",
+      "role": "security",
+      "badge_id": "SEC102",
+      "full_name": "Mary Achieng",
+      "station": "Gate B",
+      "shift": "Night",
+      "phone": "+254756789012",
+      "email": "mary.achieng@hospital.com",
+      "password": "security123",
+      "user_type": "security"
+    },
+    {
+      "id": "11",
+      "role": "security",
+      "badge_id": "SEC103",
+      "full_name": "James Kamau",
+      "station": "Parking Zone C",
+      "shift": "Evening",
+      "phone": "+254768901234",
+      "email": "james.kamau@hospital.com",
+      "password": "security123",
+      "user_type": "security"
+    },
+    {
+      "id": "12",
+      "role": "security",
+      "badge_id": "SEC104",
+      "full_name": "Grace Wanjiru",
+      "station": "Emergency Entrance",
+      "shift": "Morning",
+      "phone": "+254789012345",
+      "email": "grace.wanjiru@hospital.com",
+      "password": "security123",
+      "user_type": "security"
+    },
+    {
+      "id": "13",
+      "role": "security",
+      "badge_id": "SEC105",
+      "full_name": "Samuel Kiptoo",
+      "station": "Funeral Home",
+      "shift": "Night",
+      "phone": "+254700111222",
+      "email": "samuel.kiptoo@hospital.com",
+      "password": "security123",
+      "user_type": "security"
+    },
+    {
+      "id": "a29b",
+      "email": "pitbrad43@gmail.com",
+      "password": "admin123"
+    }
+  ]
+}
